@@ -1,0 +1,27 @@
+{
+  "name": "RottenPotatoes",
+  "namespace": "FastEddie",
+  "version_number": "1.2.2",
+  "description": "Adds a Curse Character on/off toggle on Character Selection. When on, the character you select is cursed with a fixed 1.5x curse and starts the run with 5 Curse. Solo only. Inspired by Lex Looter's [Cheat] Cursed Character.",
+  "website_url": "",
+  "dependencies": [],
+  "extra": {
+    "godot": {
+      "authors": [
+        "Fast Eddie"
+      ],
+      "tags": [
+        "Gameplay"
+      ],
+      "compatible_mod_loader_version": [
+        "6.3.0"
+      ],
+      "compatible_game_version": [
+        "1.2.0.6"
+      ],
+      "optional_dependencies": [],
+      "load_before": [],
+      "incompatibilities": []
+    }
+  }
+}
