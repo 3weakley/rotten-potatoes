@@ -2,6 +2,8 @@
 
 ![Rotten Potatoes](workshop/thumbnail.jpg)
 
+**[Subscribe on the Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3855891455)**
+
 Rotten Potatoes is a ModLoader mod for Brotato 1.2.0.6 (Godot 3.7, ModLoader 6.3.0). It recreates Lex Looter's removed mod **[Cheat] Cursed Character**. Lex Looter is the original idea and creator.
 
 This version is by Fast Eddie (Eddie Weakley). The current release is **1.2.2**.
@@ -33,7 +35,7 @@ The game's own curse code can't curse Farmer, and probably Glutton. Their "stat 
 
 ## Install
 
-Subscribe on the Steam Workshop (link coming soon).
+**[Subscribe on the Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3855891455)** (Workshop ID 3855891455).
 
 For manual or dev use, put the `FastEddie-RottenPotatoes` folder in the game's `mods-unpacked` directory when running from the Godot editor.
 
@@ -48,6 +50,14 @@ The setting is saved in `user://fasteddie_rotten_potatoes.cfg`.
 ```bash
 ./scripts/build.sh
 ```
+
+## Releasing an update
+
+1. Run `scripts/build.sh`.
+2. With Steam running, open Brotato's `GodotWorkshopUtility.exe` from the game folder. The game folder needs a `steam_appid.txt` containing `1942280`.
+3. Select `dist/FastEddie-RottenPotatoes.zip`.
+4. Enter Workshop ID `3855891455`.
+5. Upload.
 
 ## Layout
 

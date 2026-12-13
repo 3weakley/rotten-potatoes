@@ -5,6 +5,7 @@ All notable changes to Rotten Potatoes are listed here. The current release is 1
 ## 1.2.2
 
 - Fixed the doubled starting items (Creature's Fish Hook).
+- Released on the [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3855891455) on 2026-12-13.
 
 ## 1.2.1
 
