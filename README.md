@@ -1,5 +1,7 @@
 # Rotten Potatoes
 
+![Rotten Potatoes](workshop/thumbnail.jpg)
+
 Rotten Potatoes is a ModLoader mod for Brotato 1.2.0.6 (Godot 3.7, ModLoader 6.3.0). It recreates Lex Looter's removed mod **[Cheat] Cursed Character**. Lex Looter is the original idea and creator.
 
 This version is by Fast Eddie (Eddie Weakley). The current release is **1.2.2**.

@@ -1,29 +1,29 @@
 [h1]Rotten Potatoes[/h1]
+[b]Pick any character and make them rotten.[/b] Flip the [b]Rotten[/b] toggle on Character Select and your character gets cursed the way Abyssal Terrors curses items: bigger upsides, smaller downsides, and a run that fights back.
 
-Recreates Lex Looter's removed mod [noparse][Cheat] Cursed Character[/noparse]. Lex Looter is the original idea and creator. This version is by Fast Eddie (Eddie Weakley).
-
-[h2]Rotten toggle[/h2]
-Adds a [b]Rotten[/b] On/Off toggle on the Character Select screen. Needs the Abyssal Terrors DLC, since curse mechanics come from it.
-
-Hover tip: [i]1.5x curse, starts with 5 Curse. Solo only.[/i]
-
-When it's On, the character you pick gets a fixed 1.5x curse, with no randomness. Good effects are multiplied by 1.5 and downsides divided by 1.5, using the game's own curse function. The character starts the run with 5 Curse.
-
+[h2]What it does[/h2]
 [list]
-[*] The character card shows the cursed stats as soon as you toggle.
-[*] Controller support: down from the toggle goes into the character grid, and up from the top row returns to it.
-[*] It works in solo only. The toggle is hidden in co-op.
-[*] Starting item counts are kept, so Creature gets one cursed Fish Hook, not two.
-[*] Mutant safeguard: next-level XP is floored at -99 to avoid an infinite level-up loop.
+[*] Adds a [b]Rotten[/b] On/Off toggle to the Character Select screen.
+[*] When it's on, your character gets a fixed [b]1.5x curse[/b] with no random rolls. Good stats are multiplied by 1.5 and downsides are divided by 1.5, using the game's own curse math.
+[*] You start every run with [b]5 Curse[/b], so cursed enemies show up from the start.
+[*] The character card shows the cursed stats as soon as you flip the toggle, so you can compare characters before you pick.
+[*] Works with a controller: press down from the toggle to reach the character grid, and up to get back.
+[*] Your choice is remembered between sessions.
 [/list]
 
-[h2]Known limitation[/h2]
-The game's own curse code can't curse Farmer, and probably Glutton. Their "stat while at max HP" perk is missing a field the curse code expects, so they stay uncursed.
+[h2]Good to know[/h2]
+[list]
+[*] Requires the [b]Abyssal Terrors[/b] DLC, because the curse mechanic comes from it.
+[*] Solo only for now. The toggle is hidden in co-op.
+[*] Starting items aren't doubled. For example, Creature still starts with one cursed Fish Hook.
+[*] Mutant is protected from an endless level-up loop.
+[*] Farmer and Glutton can't be cursed yet, because of a quirk in the game's own curse code. They play normally with Rotten on.
+[/list]
 
-[h2]Requirements[/h2]
-Brotato 1.2.0.6, Godot 3.7, ModLoader 6.3.0, and the Abyssal Terrors DLC.
+[h2]Credits[/h2]
+Inspired by and recreated from [b]Lex Looter[/b]'s original mod [noparse][Cheat] Cursed Character[/noparse], which was removed from the Workshop. All credit for the idea goes to Lex Looter.
+Rebuilt and maintained by [b]Fast Eddie[/b].
 
-[h2]Settings[/h2]
-The setting is saved in [code]user://fasteddie_rotten_potatoes.cfg[/code].
+Open source (MIT): [url=https://github.com/3weakley/rotten-potatoes]github.com/3weakley/rotten-potatoes[/url]
 
-Version 1.2.2.
+[i]Version 1.2.2. Built for Brotato 1.2.0.6.[/i]
